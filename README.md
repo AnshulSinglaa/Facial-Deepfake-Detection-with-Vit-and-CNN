@@ -75,28 +75,51 @@ https://github.com/user-attachments/assets/d49c4e7d-727c-49de-8fe2-439f71296e3e
 
 ## 🔧 Installation & Usage
 
-To get started with the repository, you can follow these steps:
+Follow these step-by-step instructions to set up the environment and run the project locally. 
 
-1.  **Clone the repository**:
-    
-   ``` bash
-    git clone https://github.com/your-username/Facial-Deepfake-Detection-with-ViT-and-ResNet50.git
-    cd Facial-Deepfake-Detection-with-ViT-and-ResNet50` 
+### 1. Prerequisites
+Ensure you have the following installed on your system:
+- **Python 3.8+**
+- **Git**
+
+### 2. Clone the Repository
+Open your terminal and clone the project:
+```bash
+git clone https://github.com/your-username/Facial-Deepfake-Detection-with-ViT-and-ResNet50.git
+cd Facial-Deepfake-Detection-with-ViT-and-ResNet50
 ```
-    
-2.  **Install dependencies**:
-    
-   ``` bash
-    `pip install -r requirements.txt` 
-   ```
-    
-3.  **Run the web demo**:
-    
-   ```bash
-    `uvicorn backend:app --reload` 
-   ```
-    
-4.  Open your browser and navigate to `http://127.0.0.1:8000` to access the web interface.
+
+### 3. Set Up a Virtual Environment (Recommended)
+It is highly recommended to use a virtual environment to manage dependencies and avoid conflicts.
+```bash
+# Create a virtual environment named 'venv'
+python -m venv venv
+
+# Activate the virtual environment
+# On Windows:
+venv\Scripts\activate
+# On macOS/Linux:
+source venv/bin/activate
+```
+
+### 4. Install Dependencies
+Install all required Python packages via `pip`:
+```bash
+pip install -r requirements.txt
+```
+*(Note: If you encounter issues with PyTorch depending on your hardware, you may need to install the version specific to your OS/CUDA from the [official PyTorch website](https://pytorch.org/).)*
+
+### 5. Running the Application
+Start the FastAPI backend server using Uvicorn:
+```bash
+uvicorn backend:app --reload
+```
+
+### 6. Access the Web Demo
+Once the server is running, open your web browser and navigate to:
+**http://127.0.0.1:8000**
+
+You can now upload images or generate them via StyleGAN3 and classify them using the various fine-tuned models!
  --------
 ## 📅 Future Updates
 

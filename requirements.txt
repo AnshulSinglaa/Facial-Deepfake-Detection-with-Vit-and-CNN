@@ -1,9 +1,14 @@
 matplotlib
 pandas
 seaborn
-PIL
+Pillow
 transformers
 torch
+torchvision
 numpy
-sklearn
+scikit-learn
 peft
+fastapi
+uvicorn
+python-multipart
+jinja2
